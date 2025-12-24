@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { Link, Loader2, CheckCircle, AlertCircle, ExternalLink } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import { isValidUrl } from '@/lib/utils';
 import { Input, Button } from '@/components/ui';
 

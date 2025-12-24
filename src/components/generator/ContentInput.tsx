@@ -1,6 +1,5 @@
 'use client';
 
-import { useState } from 'react';
 import { FileText, Link, Edit3, ListChecks, Upload } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { ContentInput as ContentInputType } from '@/types';

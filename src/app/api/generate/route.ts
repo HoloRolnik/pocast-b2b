@@ -6,7 +6,7 @@ export async function POST(request: NextRequest) {
     const body = await request.json();
 
     // Validate required fields
-    const { language, style, voiceMode, voices, length, content } = body;
+    const { language, style, voices, length, content } = body;
 
     if (!language || !style?.template || !voices?.hostA || !length || !content) {
       return NextResponse.json(

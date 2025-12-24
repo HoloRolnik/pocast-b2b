@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Mic, Play, Pause, Users, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { voices, getVoicesByLanguage, getVoiceById } from '@/constants/voices';
+import { getVoicesByLanguage, getVoiceById } from '@/constants/voices';
 import { Voice, VoiceMode, ConversationType } from '@/types';
 import { Toggle, Select } from '@/components/ui';
 

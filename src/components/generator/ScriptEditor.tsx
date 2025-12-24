@@ -1,7 +1,6 @@
 'use client';
 
 import { Sparkles, Copy, Trash2 } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import { estimateReadingTime } from '@/lib/utils';
 import { Textarea, Button } from '@/components/ui';
 

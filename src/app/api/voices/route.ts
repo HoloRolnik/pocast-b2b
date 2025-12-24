@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { voices, filterVoices } from '@/constants/voices';
+import { filterVoices } from '@/constants/voices';
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { Check, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
-import { Button, Toggle, Card, Badge } from '@/components/ui';
+import { Button, Card, Badge } from '@/components/ui';
 
 const plans = [
   {

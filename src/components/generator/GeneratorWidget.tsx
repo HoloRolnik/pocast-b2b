@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Sparkles, ArrowRight, ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
+import { Sparkles, ChevronLeft, ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useGenerator } from '@/hooks/useGenerator';
 import { Button, Card } from '@/components/ui';
@@ -24,7 +24,7 @@ const steps = [
   { id: 5, title: 'Content', description: 'Add your content' },
 ];
 
-export default function GeneratorWidget({ className, compact = false }: GeneratorWidgetProps) {
+export default function GeneratorWidget({ className }: GeneratorWidgetProps) {
   const [currentStep, setCurrentStep] = useState(1);
   const [isGenerating, setIsGenerating] = useState(false);
 

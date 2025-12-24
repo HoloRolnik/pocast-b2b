@@ -3,7 +3,6 @@
 import { ArrowRight, Play, Sparkles } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui';
-import { cn } from '@/lib/utils';
 
 export default function Hero() {
   return (
